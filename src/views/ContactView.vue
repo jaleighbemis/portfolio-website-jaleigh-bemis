@@ -9,6 +9,7 @@ const error = ref('')
 async function sendMessage(event) {
   if (sending.value) return
 
+  const formElement = event.currentTarget
   sending.value = true
   submitted.value = false
   error.value = ''
@@ -22,7 +23,7 @@ async function sendMessage(event) {
       throw new Error('not-configured')
     }
 
-    const formData = new FormData(event.currentTarget)
+    const formData = new FormData(formElement)
     const response = await fetch('/__forms.html', {
       method: 'POST',
       headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
@@ -32,7 +33,7 @@ async function sendMessage(event) {
     if (!response.ok) throw new Error('submission-failed')
 
     submitted.value = true
-    event.currentTarget.reset()
+    formElement.reset()
   } catch (err) {
     error.value = err.message === 'not-configured'
       ? 'The contact form is not activated yet. Please try again later.'
