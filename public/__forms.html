@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Portfolio contact form definition</title>
+  </head>
+  <body>
+    <!-- Netlify detects this static form during deployment. Its fields must match ContactView.vue. -->
+    <form name="portfolio-contact" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" hidden>
+      <label>Leave this blank: <input type="text" name="bot-field" /></label>
+      <label>Your name: <input type="text" name="name" /></label>
+      <label>Your email: <input type="email" name="email" /></label>
+      <label>Message: <textarea name="message"></textarea></label>
+    </form>
+  </body>
+</html>
