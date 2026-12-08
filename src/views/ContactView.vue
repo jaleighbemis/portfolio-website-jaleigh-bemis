@@ -1,0 +1,6 @@
+<template>
+  <section class="section-wrap contact-layout">
+    <div><p class="eyebrow">LET'S CONNECT</p><h1>Good ideas start with <span class="heading-accent">a conversation.</span></h1><p class="page-lead">Interested in my projects, background, or what I'm learning next? You can find me on GitHub or explore my work here.</p><div class="actions"><a class="button button-primary" href="https://github.com/jaleighbemis" target="_blank" rel="noopener noreferrer">Visit my GitHub <span aria-hidden="true">↗</span></a><RouterLink class="button button-secondary" to="/portfolio">Browse projects <span aria-hidden="true">→</span></RouterLink></div></div>
+    <aside class="surface-card contact-card"><p class="eyebrow">FIND ME ONLINE</p><h2>Connect through my work.</h2><p>My public GitHub profile includes the code and projects I'm developing as I grow in technology.</p><a class="contact-link" href="https://github.com/jaleighbemis" target="_blank" rel="noopener noreferrer"><span>github.com/jaleighbemis</span><span aria-hidden="true">↗</span></a><p class="contact-note">This page links only to public profiles, with no personal contact information or nonfunctional forms.</p></aside>
+  </section>
+</template>
