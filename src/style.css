@@ -12,3 +12,20 @@
 @media(max-width:700px){.site-header{padding:16px 6%}.brand-name{font-size:.98rem}.menu-toggle{display:flex;align-items:center;gap:12px;padding:10px 12px;background:var(--panel);color:var(--cream);border:1px solid var(--line);border-radius:8px}.site-nav{display:none;position:absolute;top:100%;left:0;right:0;background:#27313b;border-bottom:1px solid #526881;padding:20px 6% 26px;flex-direction:column;align-items:stretch;gap:2px}.site-nav.is-open{display:flex}.site-nav a{padding:13px 8px}.site-nav .nav-contact{margin-top:8px;text-align:center}.site-footer{padding:27px 6%;flex-wrap:wrap}.section-wrap{width:88%}.hero{grid-template-columns:1fr;gap:55px;padding-block:70px 85px;min-height:0}.hero h1{font-size:clamp(3.5rem,12vw,5rem)}.hero-visual{margin:0 auto;width:min(84%,400px)}.hero-facts{margin-top:34px}.feature-grid,.skill-groups,.repo-grid,.about-layout,.contact-layout{grid-template-columns:1fr}.feature-section{padding-top:10px}.section-heading{align-items:start;flex-direction:column}.feature-card h3{margin-top:20px}.next-section{padding:54px 25px;margin-bottom:55px}.page-intro{padding-top:70px;padding-bottom:30px}.surface-card{padding:29px}.about-layout{padding-bottom:70px}.skills-block{padding-bottom:80px}.project-controls input{width:100%}.project-controls .search-field{flex:1 1 100%}.project-controls label:not(.search-field){flex:1 1 140px}.project-controls select{width:100%}.contact-layout{padding-block:75px 100px;min-height:0}.hero-facts span:not(:first-child):before{margin-right:12px}}
 @media(max-width:380px){.brand-name{display:none}.hero h1{font-size:3.2rem}.hero-visual{width:90%}.hero-stamp{left:-12px;bottom:16px;padding:14px 18px}.hero-stamp strong{font-size:1.3rem}.repo-card{padding:21px}.repo-bottom{flex-wrap:wrap}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+
+/* Contact form: Netlify Forms integration */
+.contact-profile-link{margin-top:54px}.contact-profile-link .eyebrow{margin-bottom:12px}
+.contact-form-intro{margin-bottom:23px}.contact-form{display:flex;flex-direction:column;gap:10px}
+.contact-form>label{font-size:.9rem;font-weight:700;color:var(--cream);margin-top:8px}
+.contact-form input:not([type="hidden"]),.contact-form textarea{width:100%;min-width:0;padding:13px 14px;border:1px solid #53677f;border-radius:9px;color:var(--cream);background:#202a34;line-height:1.5}
+.contact-form input::placeholder,.contact-form textarea::placeholder{color:#aab4bf}
+.contact-form textarea{resize:vertical;min-height:138px}
+.contact-submit{width:100%;margin-top:15px}
+.contact-submit:disabled{opacity:.68;cursor:wait;transform:none}
+.contact-form .contact-note{font-size:.78rem;margin:3px 0 0;line-height:1.6}
+.form-success{background:#243a37;border:1px solid #629e8d;border-radius:13px;padding:22px;color:#f4f1eb}
+.form-success strong{font-size:1.14rem}.form-success p{margin:10px 0 18px}
+.form-error{padding:12px;border:1px solid #d48a8a;border-radius:8px;background:#462d31;color:#ffcdcd!important;margin:7px 0 0!important;line-height:1.6!important}
+.text-button{background:none;border:none;padding:0;text-decoration:underline;text-underline-offset:4px}
+.honeypot-field{position:absolute;overflow:hidden;clip:rect(0,0,0,0);width:1px;height:1px;margin:-1px;padding:0;border:0}
