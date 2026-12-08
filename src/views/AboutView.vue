@@ -1,43 +1,12 @@
-
 <template>
-  <section class="content-section">
-    <p class="eyebrow">About Me</p>
-    <h1>Building a future in technology</h1>
-
-    <p>
-      I'm currently studying Information Technology at
-      Central Community College. I've enjoyed learning
-      more about programming, web development, databases,
-      and cybersecurity throughout my education.
-    </p>
-
-    <p>
-      I also work as an EDI Implementation Analyst, where
-      I get to use my problem-solving skills and work with
-      technology every day.
-    </p>
-
-    <p>
-      My long-term goal is to build a career in cybersecurity,
-      particularly in investigation and security-related work.
-      I'm excited to continue learning and gaining experience
-      in different areas of technology.
-    </p>
-  </section>
-
-  <section class="content-section skills-section">
-    <p class="eyebrow">Skills I'm Building</p>
-    <h2>Technical Skills</h2>
-
-    <div class="skills">
-      <span>Vue</span>
-      <span>JavaScript</span>
-      <span>HTML &amp; CSS</span>
-      <span>Python</span>
-      <span>SQL</span>
-      <span>Flask</span>
-      <span>Cybersecurity</span>
-    </div>
-  </section>
+  <div>
+    <section class="section-wrap page-intro"><p class="eyebrow">THE PERSON BEHIND THE CODE</p><h1>A little about <span class="heading-accent">me.</span></h1><p class="page-lead">I'm an Information Technology student and EDI Implementation Analyst who believes the best way to learn something is to build it, break it, and understand how it works.</p></section>
+    <section class="section-wrap about-layout">
+      <article class="surface-card"><p class="eyebrow">MY PATH</p><h2>Where experience meets curiosity.</h2><p>At Central Community College, I've explored web development, programming, databases, and cybersecurity. Outside the classroom, I work with technology and problem-solving every day as an EDI Implementation Analyst.</p><p>My long-term interest is in cybersecurity, especially investigative and security-related work. I'm excited to keep growing my technical skills and use them to solve meaningful problems.</p><RouterLink class="text-link" to="/portfolio">See my projects <span aria-hidden="true">↗</span></RouterLink></article>
+      <aside class="detail-stack"><div class="detail-card"><span class="detail-label">CURRENT ROLE</span><strong>EDI Implementation Analyst</strong></div><div class="detail-card"><span class="detail-label">EDUCATION</span><strong>Information Technology<br>Central Community College</strong></div><div class="detail-card"><span class="detail-label">AREA OF INTEREST</span><strong>Cybersecurity & investigations</strong></div></aside>
+    </section>
+    <section class="section-wrap skills-block"><div class="section-heading"><div><p class="eyebrow">THE TOOLKIT</p><h2>Skills I'm building.</h2></div><p class="muted small">Always learning. Always improving.</p></div>
+      <div class="skill-groups"><div class="skill-group"><h3>Development</h3><div class="skills"><span>Vue 3</span><span>JavaScript</span><span>HTML</span><span>CSS</span><span>Flask</span></div></div><div class="skill-group"><h3>Languages & data</h3><div class="skills"><span>Python</span><span>SQL</span><span>Database design</span></div></div><div class="skill-group"><h3>Interests & strengths</h3><div class="skills"><span>Cybersecurity</span><span>Problem solving</span><span>EDI</span><span>Git & GitHub</span></div></div></div>
+    </section>
+  </div>
 </template>
-
