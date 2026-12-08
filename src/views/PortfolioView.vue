@@ -35,7 +35,6 @@ const filteredRepositories = computed(() => {
     ? a.name.localeCompare(b.name)
     : new Date(b.updated_at) - new Date(a.updated_at))
 })
-const isAiProjectListed = computed(() => repositories.value.some(repo => /palia|mining.scor/i.test(`${repo.name} ${repo.description || ''}`)))
 function formatDate(date) {
   if (!date) return 'Not available'
   return new Date(date).toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' })
@@ -56,7 +55,7 @@ onMounted(fetchRepositories)
         </div>
         <div v-if="filteredRepositories.length === 0" class="state-panel">No projects match those filters. Try another search or language.</div>
         <div v-else class="repo-grid"><article v-for="(repo, index) in filteredRepositories" :key="repo.id" class="repo-card"><div class="repo-topline"><span class="repo-number">{{ String(index + 1).padStart(2, '0') }} / PROJECT</span><span v-if="repo.language" class="language-pill">{{ repo.language }}</span></div><h2><a :href="repo.html_url" target="_blank" rel="noopener noreferrer">{{ repo.name }} <span aria-hidden="true">↗</span></a></h2><p class="repo-description">{{ repo.description || 'A project shared on my public GitHub profile.' }}</p><div class="repo-bottom"><span>Updated {{ formatDate(repo.updated_at) }}</span><a :href="repo.html_url" target="_blank" rel="noopener noreferrer" :aria-label="`View ${repo.name} on GitHub`">View code <span aria-hidden="true">→</span></a></div></article></div>
-        <p class="project-footnote">Projects are fetched live from GitHub. The AI-assisted course project should appear here once its repository is public and listed on this account.<span v-if="isAiProjectListed"> A Palia/mining project was found in the results.</span></p>
+        <p class="project-footnote">Projects are fetched live from GitHub and update automatically as public repositories are added.</p>
       </template>
     </section>
   </div>
