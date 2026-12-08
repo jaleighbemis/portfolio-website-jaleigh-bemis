@@ -39,7 +39,7 @@ Meaningful updates:
 
 ## Final checks before submitting
 - Run `npm run build` and test Home, About, Projects, and Contact routes on desktop and mobile.
-- Check that projects load from GitHub, filters work, and the earlier AI-assisted Palia Mining Scorer repository appears publicly. Publish or rename it if needed.
+- Check that projects load from GitHub, filters work, and any AI-assisted application required by this course appears publicly in the list.
 - Verify the Netlify URL, take before-and-after screenshots, and add URLs and a short reflection in Canvas.
 
 **Author:** Jaleigh Bemis
